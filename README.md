@@ -1,61 +1,41 @@
 <p align="center">
-  <img src="/static/bannerr.png" alt="Banner">
-  
+  <img src="/static/bannerr.png" alt="Lycia Dufour, fullstack developer in Lille">
 </p>
 
----
+## Hi, I'm Lycia
 
-## 👋 Hi, I'm Lycia
+I'm a freelance fullstack developer based in Lille, France, working remotely since 2023.
+Most of my work is taking over web platforms that are already in production and changing them without taking them down.
+I also build applications from scratch, mostly with SvelteKit, Node.js and PostgreSQL.
 
-I'm a **fullstack web developer** passionate about creating **modern, high-performance, and elegant** applications.  
-My goal: to help my clients provide their users with reliable, smooth, and aesthetically pleasing experiences. ✨  
+I write most of my backends and tools in Go now.
 
----
+*Version française et missions détaillées sur [lycia.dev](https://lycia.dev).*
 
-## 🚀 What I Do
-- ⚡ Fullstack development (SvelteKit, React, Node.js, Prisma, PostgreSQL)  
-- 🎨 User experience-oriented design (UI/UX, TailwindCSS)  
-- 🔒 Robust and secure backends  
-- 🤝 Simple and transparent collaboration  
+## Client work
 
----
+- **Meaty SA** (Geneva, 2025–2026). A direct-sale meat marketplace built with SvelteKit. I migrated the whole codebase to Svelte 5 and rebuilt the internal design system while the site kept taking orders.
+- **INSERM** (2026). Data collection tools for a clinical study. I worked on the pipeline that extracts participant answers and maintained the questionnaire in production.
+- **AROBACE** (Lille, 2026). Banking forms and a health data extractor. I took over another developer's code, fixed the extractor and proposed an architecture that is easier to maintain.
+- **SeekTrace** (2024–2025). An open-source intelligence (OSINT) platform built from scratch with SvelteKit and NestJS. It exports to PDF, CSV and Markdown and encrypts sensitive data.
 
-## 🌱 Currently
-- 👩‍💻 Freelancing on several web projects  
-- 📖 Exploring Golang and deepening my knowledge of Kubernetes  
-- ✨ Always looking for elegant solutions for my clients  
+## Open source
 
----
+- [nah.pet](https://github.com/heyitswit/nah.pet) is a self-hosted URL shortener, an alternative to YOURLS and Shlink.
+- [zeste](https://github.com/anclavehq/zeste) is a headless cookie consent library built on the tarteaucitron.js service catalog. The core has no framework, and it ships Svelte, React and Vue bindings.
+- [lacis](https://github.com/getlacis/lacis) is a TypeScript web framework with file-based routing and no dependencies. It is [published on npm](https://www.npmjs.com/package/lacis) and documented at [lacis.lycia.dev](http://lacis.lycia.dev/).
+- [cfmail](https://github.com/heyitswit/cfmail) is a mail system that runs entirely on Cloudflare (Email Routing, R2, Durable Objects), with a SvelteKit webmail and a Go IMAP/SMTP bridge.
+- [sas](https://github.com/anclavehq/sas) is a minimal WireGuard gateway for Docker, written in Rust. It can replace Gluetun for NordVPN setups.
 
-## 🛠️ Stack & Tools
-<div align="center">  
-  <img src="https://img.shields.io/badge/-SvelteKit-FF3E00?logo=svelte&logoColor=white&style=for-the-badge" />
-  <img src="https://img.shields.io/badge/-Nextjs-black?logo=next.js&logoColor=white&style=for-the-badge" />
-  <img src="https://img.shields.io/badge/-React-61DAFB?logo=react&logoColor=black&style=for-the-badge" />
-  <img src="https://img.shields.io/badge/-Node.js-43853D?logo=node.js&logoColor=white&style=for-the-badge" />
-  <img src="https://img.shields.io/badge/-TailwindCSS-06B6D4?logo=tailwindcss&logoColor=white&style=for-the-badge" />
-  <img src="https://img.shields.io/badge/-PostgreSQL-316192?logo=postgresql&logoColor=white&style=for-the-badge" />
-  <img src="https://img.shields.io/badge/-Prisma-2D3748?logo=prisma&logoColor=white&style=for-the-badge" />
-</div>  
+## Tools I use
 
-*(and more: Docker, Redis, Next.js, Go, Wails…)*  
+SvelteKit, React and Next.js on the front end. Node.js, NestJS, Go and some Rust on the server. PostgreSQL and MySQL with Prisma or Drizzle. Docker and Vercel for deployment.
 
----
+## Outside client work
 
-## ✨ Fun Fact
-> *“Night Shift is my default mode 🌙”*  
+I build tools for my own setup: apps for my UGREEN NAS, an [anime episode watcher](https://github.com/heyitswit/guetteur), and a [WireGuard gateway](https://github.com/anclavehq/sas) that routes them through a VPN.
+I write most of them at night.
 
----
+## Contact
 
-## 📫 Contact Me
-<p align="center">
-  <a href="mailto:contact@lycia.dev">
-    <img src="https://img.shields.io/badge/email-contact@lycia.dev-a0bfff?style=for-the-badge&logo=gmail" />
-  </a>
-  <a href="https://linkedin.com/in/lycia-dufour">
-    <img src="https://img.shields.io/badge/linkedin-Lycia%20Dufour-a0bfff?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://lycia.dev">
-    <img src="https://img.shields.io/badge/portfolio-lycia.dev-fddde6?style=for-the-badge&logo=vercel&logoColor=white" />
-  </a>
-</p>
+[contact@lycia.dev](mailto:contact@lycia.dev) · [LinkedIn](https://fr.linkedin.com/in/lycia-dufour-3ab8302b3) · [Malt](https://www.malt.fr/profile/lyciadufour) · [lycia.dev](https://lycia.dev)

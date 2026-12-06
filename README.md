@@ -1,41 +1,48 @@
-<p align="center">
-  <img src="/static/bannerr.png" alt="Lycia Dufour, fullstack developer in Lille">
+<a href="https://lycia.dev">
+  <img src="/static/banner.png" alt="Lycia Dufour, fullstack developer in Lille">
+</a>
+
+Freelance fullstack developer since 2023, working remotely from Lille.
+I take over web platforms in production and change them without taking them down.
+
+<p>
+  <img src="https://img.shields.io/badge/SvelteKit-20202b?style=for-the-badge&logo=svelte&logoColor=a9db1c" alt="SvelteKit">
+  <img src="https://img.shields.io/badge/Next.js-20202b?style=for-the-badge&logo=nextdotjs&logoColor=a9db1c" alt="Next.js">
+  <img src="https://img.shields.io/badge/TypeScript-20202b?style=for-the-badge&logo=typescript&logoColor=a9db1c" alt="TypeScript">
+  <img src="https://img.shields.io/badge/Node.js-20202b?style=for-the-badge&logo=nodedotjs&logoColor=a9db1c" alt="Node.js">
+  <img src="https://img.shields.io/badge/NestJS-20202b?style=for-the-badge&logo=nestjs&logoColor=a9db1c" alt="NestJS">
+  <img src="https://img.shields.io/badge/Go-20202b?style=for-the-badge&logo=go&logoColor=a9db1c" alt="Go">
+  <img src="https://img.shields.io/badge/Rust-20202b?style=for-the-badge&logo=rust&logoColor=a9db1c" alt="Rust">
+  <img src="https://img.shields.io/badge/PostgreSQL-20202b?style=for-the-badge&logo=postgresql&logoColor=a9db1c" alt="PostgreSQL">
+  <img src="https://img.shields.io/badge/Prisma-20202b?style=for-the-badge&logo=prisma&logoColor=a9db1c" alt="Prisma">
+  <img src="https://img.shields.io/badge/Drizzle-20202b?style=for-the-badge&logo=drizzle&logoColor=a9db1c" alt="Drizzle">
+  <img src="https://img.shields.io/badge/Docker-20202b?style=for-the-badge&logo=docker&logoColor=a9db1c" alt="Docker">
 </p>
-
-## Hi, I'm Lycia
-
-I'm a freelance fullstack developer based in Lille, France, working remotely since 2023.
-Most of my work is taking over web platforms that are already in production and changing them without taking them down.
-I also build applications from scratch, mostly with SvelteKit, Node.js and PostgreSQL.
-
-I write most of my backends and tools in Go now.
-
-*Version française et missions détaillées sur [lycia.dev](https://lycia.dev).*
 
 ## Client work
 
-- **Meaty SA** (Geneva, 2025–2026). A direct-sale meat marketplace built with SvelteKit. I migrated the whole codebase to Svelte 5 and rebuilt the internal design system while the site kept taking orders.
-- **INSERM** (2026). Data collection tools for a clinical study. I worked on the pipeline that extracts participant answers and maintained the questionnaire in production.
-- **AROBACE** (Lille, 2026). Banking forms and a health data extractor. I took over another developer's code, fixed the extractor and proposed an architecture that is easier to maintain.
-- **SeekTrace** (2024–2025). An open-source intelligence (OSINT) platform built from scratch with SvelteKit and NestJS. It exports to PDF, CSV and Markdown and encrypts sensitive data.
+| Client | What I did |
+|---|---|
+| **Meaty SA**, Geneva | Migrated a live marketplace to Svelte 5 and rebuilt its design system. No downtime. |
+| **INSERM** | Data collection tools for a clinical study. |
+| **AROBACE**, Lille | Took over banking forms and a health data extractor from another developer. |
+| **SeekTrace** | OSINT platform built from scratch with SvelteKit and NestJS. |
 
 ## Open source
 
-- [nah.pet](https://github.com/heyitswit/nah.pet) is a self-hosted URL shortener, an alternative to YOURLS and Shlink.
-- [zeste](https://github.com/anclavehq/zeste) is a headless cookie consent library built on the tarteaucitron.js service catalog. The core has no framework, and it ships Svelte, React and Vue bindings.
-- [lacis](https://github.com/getlacis/lacis) is a TypeScript web framework with file-based routing and no dependencies. It is [published on npm](https://www.npmjs.com/package/lacis) and documented at [lacis.lycia.dev](http://lacis.lycia.dev/).
-- [cfmail](https://github.com/heyitswit/cfmail) is a mail system that runs entirely on Cloudflare (Email Routing, R2, Durable Objects), with a SvelteKit webmail and a Go IMAP/SMTP bridge.
-- [sas](https://github.com/anclavehq/sas) is a minimal WireGuard gateway for Docker, written in Rust. It can replace Gluetun for NordVPN setups.
+| Project | What it is |
+|---|---|
+| [**nah.pet**](https://github.com/heyitswit/nah.pet) ![stars](https://img.shields.io/github/stars/heyitswit/nah.pet?style=flat-square&color=8aa3ff&label=%E2%98%85) | Self-hosted URL shortener |
+| [**zeste**](https://github.com/anclavehq/zeste) | Headless cookie consent for Svelte, React and Vue |
+| [**lacis**](https://github.com/getlacis/lacis) | TypeScript web framework with no dependencies |
+| [**cfmail**](https://github.com/heyitswit/cfmail) | Mail system running entirely on Cloudflare, with a Go IMAP/SMTP bridge |
+| [**sas**](https://github.com/anclavehq/sas) | WireGuard gateway for Docker, in Rust |
 
-## Tools I use
+Outside client work, I build tools for my own setup, mostly at night.
 
-SvelteKit, React and Next.js on the front end. Node.js, NestJS, Go and some Rust on the server. PostgreSQL and MySQL with Prisma or Drizzle. Docker and Vercel for deployment.
-
-## Outside client work
-
-I build tools for my own setup: apps for my UGREEN NAS, an [anime episode watcher](https://github.com/heyitswit/guetteur), and a [WireGuard gateway](https://github.com/anclavehq/sas) that routes them through a VPN.
-I write most of them at night.
-
-## Contact
-
-[contact@lycia.dev](mailto:contact@lycia.dev) · [LinkedIn](https://fr.linkedin.com/in/lycia-dufour-3ab8302b3) · [Malt](https://www.malt.fr/profile/lyciadufour) · [lycia.dev](https://lycia.dev)
+<p>
+  <a href="mailto:contact@lycia.dev"><img src="https://img.shields.io/badge/contact%40lycia.dev-a9db1c?style=for-the-badge" alt="Email"></a>
+  <a href="https://fr.linkedin.com/in/lycia-dufour-3ab8302b3"><img src="https://img.shields.io/badge/LinkedIn-8aa3ff?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="https://www.malt.fr/profile/lyciadufour"><img src="https://img.shields.io/badge/Malt-8aa3ff?style=for-the-badge" alt="Malt"></a>
+  <a href="https://lycia.dev"><img src="https://img.shields.io/badge/lycia.dev-8aa3ff?style=for-the-badge" alt="Portfolio"></a>
+</p>

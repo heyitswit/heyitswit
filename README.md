@@ -33,10 +33,10 @@ I take over web platforms in production and change them without taking them down
 | Project | What it is |
 |---|---|
 | [**nah.pet**](https://github.com/heyitswit/nah.pet) ![stars](https://img.shields.io/github/stars/heyitswit/nah.pet?style=flat-square&color=8aa3ff&label=%E2%98%85) | Self-hosted URL shortener |
-| [**zeste**](https://github.com/anclavehq/zeste) | Headless cookie consent for Svelte, React and Vue |
+| [**zeste**](https://github.com/anclavehq/zeste) ![stars](https://img.shields.io/github/stars/anclavehq/zeste?style=flat-square&color=8aa3ff&label=%E2%98%85) | Headless cookie consent for Svelte, React and Vue |
+| [**sas**](https://github.com/anclavehq/sas) ![stars](https://img.shields.io/github/stars/anclavehq/sas?style=flat-square&color=8aa3ff&label=%E2%98%85) | WireGuard gateway for Docker, in Rust |
 | [**lacis**](https://github.com/getlacis/lacis) | TypeScript web framework with no dependencies |
 | [**cfmail**](https://github.com/heyitswit/cfmail) | Mail system running entirely on Cloudflare, with a Go IMAP/SMTP bridge |
-| [**sas**](https://github.com/anclavehq/sas) | WireGuard gateway for Docker, in Rust |
 
 Outside client work, I build tools for my own setup, mostly at night.
 
